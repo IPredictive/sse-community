@@ -130,7 +130,7 @@ def _yahoo_chart():
     import requests
 
     url = "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS"
-    params = {"range": "max", "interval": "1d", "events": "history"}
+    params = {"range": "30d", "interval": "1d", "events": "history", "_cb": str(int(time.time()))}
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/125.0 Safari/537.36",
         "Accept": "application/json",
@@ -167,11 +167,11 @@ def fetch_sse():
     try:
         import akshare as ak
         candidates.extend([
-            ("eastmoney-akshare", lambda: ak.stock_zh_index_daily_em(
+            ("eastmoney-akshare", lambda: ak.index_zh_daily_em(
                 symbol="sh000001", start_date="19900101", end_date="20500101"
             )),
-            ("sina-akshare", lambda: ak.stock_zh_index_daily(symbol="sh000001")),
-            ("tencent-akshare", lambda: ak.stock_zh_index_daily_tx(symbol="sh000001").rename(
+            ("sina-akshare", lambda: ak.index_zh_daily_sina(symbol="sh000001")),
+            ("tencent-akshare", lambda: ak.index_zh_daily_tx(symbol="sh000001").rename(
                 columns={"amount": "volume"}
             )),
         ])
