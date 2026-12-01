@@ -1,5 +1,5 @@
 {
-  "sample_count": 310,
+  "sample_count": 327,
   "events": {
     "geopolitical": {
       "samples": 6,
@@ -37,9 +37,9 @@
       "avg_brier": 0.3662
     },
     "volatility_shock": {
-      "samples": 46,
-      "accuracy": 0.4783,
-      "avg_brier": 0.2923
+      "samples": 63,
+      "accuracy": 0.4127,
+      "avg_brier": 0.3058
     }
   },
   "by_brain": {
@@ -59,10 +59,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.2571,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.2719,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -82,10 +82,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.2571,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.2719,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -98,8 +98,8 @@
         "false_bear": 3
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.0,
+        "samples": 3,
+        "accuracy": 0.3333,
         "avg_brier": 0.25,
         "false_bull": 0,
         "false_bear": 2
@@ -114,10 +114,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.2386,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.294,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -130,9 +130,9 @@
         "false_bear": 1
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.0,
-        "avg_brier": 0.254,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.2527,
         "false_bull": 0,
         "false_bear": 2
       }
@@ -153,9 +153,9 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.0,
-        "avg_brier": 0.3724,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.3213,
         "false_bull": 0,
         "false_bear": 2
       }
@@ -169,10 +169,10 @@
         "false_bear": 0
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.2285,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.2684,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -185,10 +185,10 @@
         "false_bear": 0
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 1.0,
-        "avg_brier": 0.2273,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.6667,
+        "avg_brier": 0.2379,
+        "false_bull": 1,
         "false_bear": 0
       }
     },
@@ -208,10 +208,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.3072,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.3346,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -231,10 +231,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.1673,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.2791,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -254,10 +254,10 @@
         "false_bear": 15
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 0.5,
-        "avg_brier": 0.287,
-        "false_bull": 0,
+        "samples": 5,
+        "accuracy": 0.4,
+        "avg_brier": 0.2938,
+        "false_bull": 1,
         "false_bear": 2
       }
     },
@@ -277,10 +277,10 @@
         "false_bear": 2
       },
       "volatility_shock": {
-        "samples": 2,
-        "accuracy": 0.5,
-        "avg_brier": 0.2701,
-        "false_bull": 0,
+        "samples": 3,
+        "accuracy": 0.3333,
+        "avg_brier": 0.3057,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -300,10 +300,10 @@
         "false_bear": 9
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 0.5,
-        "avg_brier": 0.241,
-        "false_bull": 0,
+        "samples": 5,
+        "accuracy": 0.4,
+        "avg_brier": 0.2977,
+        "false_bull": 1,
         "false_bear": 2
       }
     },
@@ -316,10 +316,10 @@
         "false_bear": 6
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 0.75,
-        "avg_brier": 0.2406,
-        "false_bull": 0,
+        "samples": 5,
+        "accuracy": 0.6,
+        "avg_brier": 0.2558,
+        "false_bull": 1,
         "false_bear": 1
       }
     },
@@ -332,10 +332,10 @@
         "false_bear": 8
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 0.5,
-        "avg_brier": 0.2375,
-        "false_bull": 0,
+        "samples": 5,
+        "accuracy": 0.4,
+        "avg_brier": 0.3021,
+        "false_bull": 1,
         "false_bear": 2
       }
     },
@@ -348,10 +348,10 @@
         "false_bear": 8
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 1.0,
-        "avg_brier": 0.2114,
-        "false_bull": 0,
+        "samples": 5,
+        "accuracy": 0.8,
+        "avg_brier": 0.2297,
+        "false_bull": 1,
         "false_bear": 0
       }
     },
@@ -371,9 +371,9 @@
         "false_bear": 9
       },
       "volatility_shock": {
-        "samples": 4,
-        "accuracy": 0.0,
-        "avg_brier": 0.7294,
+        "samples": 5,
+        "accuracy": 0.2,
+        "avg_brier": 0.6222,
         "false_bull": 0,
         "false_bear": 4
       }
