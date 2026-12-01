@@ -15,17 +15,7 @@ on:
   schedule:
     - cron: "35 15 * * 1-5"
       timezone: "Asia/Singapore"
-    - cron: "50 15 * * 1-5"
-      timezone: "Asia/Singapore"
-    - cron: "05 16 * * 1-5"
-      timezone: "Asia/Singapore"
-    - cron: "20 16 * * 1-5"
-      timezone: "Asia/Singapore"
     - cron: "35 16 * * 1-5"
-      timezone: "Asia/Singapore"
-    - cron: "50 16 * * 1-5"
-      timezone: "Asia/Singapore"
-    - cron: "05 17 * * 1-5"
       timezone: "Asia/Singapore"
     - cron: "20 17 * * 1-5"
       timezone: "Asia/Singapore"
@@ -37,7 +27,7 @@ permissions:
 
 concurrency:
   group: github-pages-deployment
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
