@@ -10,13 +10,25 @@ on:
       - "requirements.txt"
       - "site/community.js"
       - ".github/workflows/daily.yml"
-  # Singapore time (UTC+8): start one persistent post-close refresh loop at 15:35.
-  # refresh_market_data.py retries every 10 minutes until today's market bar arrives,
-  # or 17:35 Singapore time. The workflow then runs the 9-brain pipeline once. 
+  # Singapore time (UTC+8): use several staggered post-close triggers.
+  # GitHub schedule is best-effort and can be delayed or dropped under load.
   schedule:
-    # Two staggered post-close triggers reduce the impact of GitHub scheduler delays.
-    - cron: "40 7 * * 1-5"
-    - cron: "10 8 * * 1-5"
+    - cron: "35 15 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "50 15 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "05 16 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "20 16 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "35 16 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "50 16 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "05 17 * * 1-5"
+      timezone: "Asia/Singapore"
+    - cron: "20 17 * * 1-5"
+      timezone: "Asia/Singapore"
 
 permissions:
   contents: write
@@ -25,7 +37,7 @@ permissions:
 
 concurrency:
   group: github-pages-deployment
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -52,7 +64,7 @@ jobs:
         run: git pull --rebase origin main
 
       - name: Repeated post-close market refresh (10-minute interval)
-        timeout-minutes: 140
+        timeout-minutes: 180
         env:
           SSE_ALLOW_STALE: "0"
         run: python refresh_market_data.py --interval-seconds 600 --deadline 17:35
