@@ -1,0 +1,59 @@
+name: Daily SSE Watchdog
+
+on:
+  schedule:
+    - cron: "40 7 * * 1-5"
+    - cron: "55 7 * * 1-5"
+    - cron: "10 8 * * 1-5"
+    - cron: "25 8 * * 1-5"
+    - cron: "40 8 * * 1-5"
+    - cron: "55 8 * * 1-5"
+    - cron: "10 9 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check today's production run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TODAY=$(TZ=Asia/Singapore date +%F)
+          echo "Singapore date: $TODAY"
+
+          RUNS=$(gh run list \
+            --workflow daily.yml \
+            --limit 30 \
+            --json databaseId,status,conclusion,createdAt,event \
+            --jq '.[] | [.databaseId,.status,.conclusion,.createdAt,.event] | @tsv')
+
+          echo "Recent Daily SSE runs:"
+          echo "$RUNS"
+
+          if echo "$RUNS" | awk -F'\t' -v d="$TODAY" '
+            index($4,d)==1 && ($2=="queued" || $2=="in_progress") { found=1 }
+            END { exit(found ? 0 : 1) }
+          '; then
+            echo "Daily SSE pipeline is already queued/running today; no dispatch needed."
+            exit 0
+          fi
+
+          if echo "$RUNS" | awk -F'\t' -v d="$TODAY" '
+            index($4,d)==1 && $2=="completed" && $3=="success" { found=1 }
+            END { exit(found ? 0 : 1) }
+          '; then
+            echo "Daily SSE pipeline completed successfully today."
+            exit 0
+          fi
+
+          echo "No successful or active Daily SSE run for $TODAY."
+          echo "Dispatching a recovery run now."
+          gh workflow run daily.yml --ref main
+          echo "Recovery dispatch submitted."
