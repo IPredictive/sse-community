@@ -2,243 +2,243 @@
   "regime": "震荡/趋势转换",
   "event_label": "policy_macro",
   "report": {
-    "sample_count": 344,
-    "as_of_date": "2026-12-02",
+    "sample_count": 361,
+    "as_of_date": "2026-12-03",
     "event_label": "policy_macro",
-    "event_samples": 81,
-    "similarity_as_of": "2026-12-02",
-    "similarity_matched_samples": 344,
+    "event_samples": 85,
+    "similarity_as_of": "2026-12-03",
+    "similarity_matched_samples": 361,
     "nearest_cases": [
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "A9_SUPER_CHIEF",
-        "prob_up": 0.516,
-        "actual_up": 1,
-        "correct": 1
+        "prob_up": 0.5735,
+        "actual_up": 0,
+        "correct": 0
       },
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "A9_market_structure",
-        "prob_up": 0.4653,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
-        "agent": "technical",
-        "prob_up": 0.3865,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
-        "agent": "flow",
-        "prob_up": 0.6633,
-        "actual_up": 1,
+        "prob_up": 0.4331,
+        "actual_up": 0,
         "correct": 1
       },
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "CHIEF_ANALYST_CALIBRATED",
-        "prob_up": 0.5452,
-        "actual_up": 1,
-        "correct": 1
+        "prob_up": 0.6273,
+        "actual_up": 0,
+        "correct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "similarity": 0.9135,
+        "agent": "technical",
+        "prob_up": 0.8213,
+        "actual_up": 0,
+        "correct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "similarity": 0.9135,
+        "agent": "flow",
+        "prob_up": 0.6505,
+        "actual_up": 0,
+        "correct": 0
       }
     ],
     "brains": {
       "A9_SUPER_CHIEF": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.5,
-          "avg_brier": 0.2564,
-          "wrong_rate": 0.5,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.263,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.5,
-          "wrong_streak": 0,
+          "severe_error_rate": 0.5455,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5152,
-          "weighted_brier": 0.2562,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4479,
+          "weighted_brier": 0.2657,
+          "avg_similarity": 0.6284
         }
       },
       "A9_chief_super": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.5,
-          "avg_brier": 0.2564,
-          "wrong_rate": 0.5,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.263,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.5,
-          "wrong_streak": 0,
+          "severe_error_rate": 0.5455,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5152,
-          "weighted_brier": 0.2562,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4479,
+          "weighted_brier": 0.2657,
+          "avg_similarity": 0.6284
         }
       },
       "A9_geopolitical": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.4,
+          "samples": 11,
+          "accuracy": 0.4545,
           "avg_brier": 0.25,
-          "wrong_rate": 0.6,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
           "severe_error_rate": 1.0,
-          "wrong_streak": 1,
-          "attribution": "方向判断错误偏多"
+          "wrong_streak": 0,
+          "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.4215,
+          "neighbors": 11,
+          "weighted_accuracy": 0.4911,
           "weighted_brier": 0.25,
-          "avg_similarity": 0.5977
+          "avg_similarity": 0.6284
         }
       },
       "A9_global": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.6,
-          "avg_brier": 0.2509,
-          "wrong_rate": 0.4,
+          "samples": 11,
+          "accuracy": 0.5455,
+          "avg_brier": 0.2554,
+          "wrong_rate": 0.4545,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.4,
-          "wrong_streak": 0,
-          "attribution": "正常波动"
+          "severe_error_rate": 0.4545,
+          "wrong_streak": 1,
+          "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.6145,
-          "weighted_brier": 0.2502,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.5341,
+          "weighted_brier": 0.2567,
+          "avg_similarity": 0.6284
         }
       },
       "A9_macro": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.3,
-          "avg_brier": 0.2428,
-          "wrong_rate": 0.7,
+          "samples": 11,
+          "accuracy": 0.2727,
+          "avg_brier": 0.2513,
+          "wrong_rate": 0.7273,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.8,
-          "wrong_streak": 1,
+          "severe_error_rate": 0.8182,
+          "wrong_streak": 2,
           "attribution": "方向判断错误偏多"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.3091,
-          "weighted_brier": 0.2441,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.2624,
+          "weighted_brier": 0.256,
+          "avg_similarity": 0.6284
         }
       },
       "A9_market_structure": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.4,
-          "avg_brier": 0.2921,
-          "wrong_rate": 0.6,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.2826,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.6,
-          "wrong_streak": 1,
-          "attribution": "方向判断错误偏多"
+          "severe_error_rate": 0.5455,
+          "wrong_streak": 0,
+          "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.4215,
-          "weighted_brier": 0.2853,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4911,
+          "weighted_brier": 0.2736,
+          "avg_similarity": 0.6284
         }
       },
       "A9_money_sentiment": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.6,
-          "avg_brier": 0.2525,
-          "wrong_rate": 0.4,
+          "samples": 11,
+          "accuracy": 0.5455,
+          "avg_brier": 0.2689,
+          "wrong_rate": 0.4545,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.6,
-          "wrong_streak": 2,
+          "severe_error_rate": 0.6364,
+          "wrong_streak": 3,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5706,
-          "weighted_brier": 0.2557,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4942,
+          "weighted_brier": 0.2784,
+          "avg_similarity": 0.6284
         }
       },
       "A9_policy": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.6,
-          "avg_brier": 0.2444,
-          "wrong_rate": 0.4,
+          "samples": 11,
+          "accuracy": 0.5455,
+          "avg_brier": 0.2451,
+          "wrong_rate": 0.4545,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.4,
-          "wrong_streak": 0,
-          "attribution": "正常波动"
+          "severe_error_rate": 0.4545,
+          "wrong_streak": 1,
+          "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5785,
-          "weighted_brier": 0.2455,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.5089,
+          "weighted_brier": 0.2463,
+          "avg_similarity": 0.6284
         }
       },
       "A9_quant": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.5,
-          "avg_brier": 0.2809,
-          "wrong_rate": 0.5,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.2909,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.5,
-          "wrong_streak": 0,
+          "severe_error_rate": 0.5455,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5152,
-          "weighted_brier": 0.276,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4479,
+          "weighted_brier": 0.2911,
+          "avg_similarity": 0.6284
         }
       },
       "A9_technical": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.5,
-          "avg_brier": 0.2422,
-          "wrong_rate": 0.5,
-          "overconfidence_error_rate": 0.1,
-          "severe_error_rate": 0.8,
-          "wrong_streak": 0,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.2762,
+          "wrong_rate": 0.5455,
+          "overconfidence_error_rate": 0.1818,
+          "severe_error_rate": 0.8182,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5152,
-          "weighted_brier": 0.2451,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4479,
+          "weighted_brier": 0.2922,
+          "avg_similarity": 0.6284
         }
       },
       "CHIEF_ANALYST": {
@@ -246,37 +246,37 @@
         "postmortem": {
           "samples": 20,
           "accuracy": 0.55,
-          "avg_brier": 0.2507,
+          "avg_brier": 0.2501,
           "wrong_rate": 0.45,
           "overconfidence_error_rate": 0.0,
           "severe_error_rate": 0.45,
-          "wrong_streak": 0,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.658,
-          "weighted_brier": 0.2326,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.5889,
+          "weighted_brier": 0.2437,
+          "avg_similarity": 0.6452
         }
       },
       "CHIEF_ANALYST_CALIBRATED": {
         "weight": 1.0,
         "postmortem": {
-          "samples": 10,
-          "accuracy": 0.5,
-          "avg_brier": 0.2666,
-          "wrong_rate": 0.5,
+          "samples": 11,
+          "accuracy": 0.4545,
+          "avg_brier": 0.2781,
+          "wrong_rate": 0.5455,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.5,
-          "wrong_streak": 0,
+          "severe_error_rate": 0.5455,
+          "wrong_streak": 1,
           "attribution": "概率校准偏差"
         },
         "similar_cases": {
-          "neighbors": 10,
-          "weighted_accuracy": 0.5152,
-          "weighted_brier": 0.2656,
-          "avg_similarity": 0.5977
+          "neighbors": 11,
+          "weighted_accuracy": 0.4479,
+          "weighted_brier": 0.2821,
+          "avg_similarity": 0.6284
         }
       },
       "flow": {
@@ -284,18 +284,18 @@
         "postmortem": {
           "samples": 20,
           "accuracy": 0.65,
-          "avg_brier": 0.254,
+          "avg_brier": 0.2617,
           "wrong_rate": 0.35,
           "overconfidence_error_rate": 0.05,
           "severe_error_rate": 0.35,
-          "wrong_streak": 0,
+          "wrong_streak": 1,
           "attribution": "正常波动"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.7322,
-          "weighted_brier": 0.2336,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.6636,
+          "weighted_brier": 0.2501,
+          "avg_similarity": 0.6452
         }
       },
       "macro": {
@@ -303,18 +303,18 @@
         "postmortem": {
           "samples": 20,
           "accuracy": 0.4,
-          "avg_brier": 0.2643,
+          "avg_brier": 0.2659,
           "wrong_rate": 0.6,
           "overconfidence_error_rate": 0.0,
           "severe_error_rate": 0.6,
-          "wrong_streak": 3,
+          "wrong_streak": 0,
           "attribution": "方向判断错误偏多"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.3016,
-          "weighted_brier": 0.2729,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.3449,
+          "weighted_brier": 0.2709,
+          "avg_similarity": 0.6452
         }
       },
       "overseas": {
@@ -322,37 +322,37 @@
         "postmortem": {
           "samples": 20,
           "accuracy": 0.65,
-          "avg_brier": 0.2356,
+          "avg_brier": 0.2359,
           "wrong_rate": 0.35,
           "overconfidence_error_rate": 0.1,
           "severe_error_rate": 0.35,
-          "wrong_streak": 0,
+          "wrong_streak": 1,
           "attribution": "正常波动"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.5042,
-          "weighted_brier": 0.2464,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.4704,
+          "weighted_brier": 0.261,
+          "avg_similarity": 0.6452
         }
       },
       "sentiment": {
         "weight": 1.0,
         "postmortem": {
           "samples": 20,
-          "accuracy": 0.65,
-          "avg_brier": 0.2389,
-          "wrong_rate": 0.35,
+          "accuracy": 0.7,
+          "avg_brier": 0.2374,
+          "wrong_rate": 0.3,
           "overconfidence_error_rate": 0.0,
-          "severe_error_rate": 0.4,
+          "severe_error_rate": 0.35,
           "wrong_streak": 0,
           "attribution": "正常波动"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.5102,
-          "weighted_brier": 0.2524,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.5204,
+          "weighted_brier": 0.2504,
+          "avg_similarity": 0.6452
         }
       },
       "technical": {
@@ -360,209 +360,209 @@
         "postmortem": {
           "samples": 20,
           "accuracy": 0.45,
-          "avg_brier": 0.3888,
+          "avg_brier": 0.3802,
           "wrong_rate": 0.55,
           "overconfidence_error_rate": 0.5,
           "severe_error_rate": 0.55,
-          "wrong_streak": 1,
+          "wrong_streak": 2,
           "attribution": "过度自信偏多"
         },
         "similar_cases": {
           "neighbors": 30,
-          "weighted_accuracy": 0.6236,
-          "weighted_brier": 0.2686,
-          "avg_similarity": 0.6271
+          "weighted_accuracy": 0.5815,
+          "weighted_brier": 0.3054,
+          "avg_similarity": 0.6452
         }
       }
     }
   },
   "postmortem": {
-    "sample_count": 344,
+    "sample_count": 361,
     "agents": {
       "A9_SUPER_CHIEF": {
-        "samples": 10,
-        "accuracy": 0.5,
-        "avg_brier": 0.2564,
-        "wrong_rate": 0.5,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.263,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.5,
-        "wrong_streak": 0,
+        "severe_error_rate": 0.5455,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "A9_chief_super": {
-        "samples": 10,
-        "accuracy": 0.5,
-        "avg_brier": 0.2564,
-        "wrong_rate": 0.5,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.263,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.5,
-        "wrong_streak": 0,
+        "severe_error_rate": 0.5455,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "A9_geopolitical": {
-        "samples": 10,
-        "accuracy": 0.4,
+        "samples": 11,
+        "accuracy": 0.4545,
         "avg_brier": 0.25,
-        "wrong_rate": 0.6,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
         "severe_error_rate": 1.0,
-        "wrong_streak": 1,
-        "attribution": "方向判断错误偏多"
+        "wrong_streak": 0,
+        "attribution": "概率校准偏差"
       },
       "A9_global": {
-        "samples": 10,
-        "accuracy": 0.6,
-        "avg_brier": 0.2509,
-        "wrong_rate": 0.4,
+        "samples": 11,
+        "accuracy": 0.5455,
+        "avg_brier": 0.2554,
+        "wrong_rate": 0.4545,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.4,
-        "wrong_streak": 0,
-        "attribution": "正常波动"
+        "severe_error_rate": 0.4545,
+        "wrong_streak": 1,
+        "attribution": "概率校准偏差"
       },
       "A9_macro": {
-        "samples": 10,
-        "accuracy": 0.3,
-        "avg_brier": 0.2428,
-        "wrong_rate": 0.7,
+        "samples": 11,
+        "accuracy": 0.2727,
+        "avg_brier": 0.2513,
+        "wrong_rate": 0.7273,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.8,
-        "wrong_streak": 1,
+        "severe_error_rate": 0.8182,
+        "wrong_streak": 2,
         "attribution": "方向判断错误偏多"
       },
       "A9_market_structure": {
-        "samples": 10,
-        "accuracy": 0.4,
-        "avg_brier": 0.2921,
-        "wrong_rate": 0.6,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.2826,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.6,
-        "wrong_streak": 1,
-        "attribution": "方向判断错误偏多"
+        "severe_error_rate": 0.5455,
+        "wrong_streak": 0,
+        "attribution": "概率校准偏差"
       },
       "A9_money_sentiment": {
-        "samples": 10,
-        "accuracy": 0.6,
-        "avg_brier": 0.2525,
-        "wrong_rate": 0.4,
+        "samples": 11,
+        "accuracy": 0.5455,
+        "avg_brier": 0.2689,
+        "wrong_rate": 0.4545,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.6,
-        "wrong_streak": 2,
+        "severe_error_rate": 0.6364,
+        "wrong_streak": 3,
         "attribution": "概率校准偏差"
       },
       "A9_policy": {
-        "samples": 10,
-        "accuracy": 0.6,
-        "avg_brier": 0.2444,
-        "wrong_rate": 0.4,
+        "samples": 11,
+        "accuracy": 0.5455,
+        "avg_brier": 0.2451,
+        "wrong_rate": 0.4545,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.4,
-        "wrong_streak": 0,
-        "attribution": "正常波动"
+        "severe_error_rate": 0.4545,
+        "wrong_streak": 1,
+        "attribution": "概率校准偏差"
       },
       "A9_quant": {
-        "samples": 10,
-        "accuracy": 0.5,
-        "avg_brier": 0.2809,
-        "wrong_rate": 0.5,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.2909,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.5,
-        "wrong_streak": 0,
+        "severe_error_rate": 0.5455,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "A9_technical": {
-        "samples": 10,
-        "accuracy": 0.5,
-        "avg_brier": 0.2422,
-        "wrong_rate": 0.5,
-        "overconfidence_error_rate": 0.1,
-        "severe_error_rate": 0.8,
-        "wrong_streak": 0,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.2762,
+        "wrong_rate": 0.5455,
+        "overconfidence_error_rate": 0.1818,
+        "severe_error_rate": 0.8182,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "CHIEF_ANALYST": {
         "samples": 20,
         "accuracy": 0.55,
-        "avg_brier": 0.2507,
+        "avg_brier": 0.2501,
         "wrong_rate": 0.45,
         "overconfidence_error_rate": 0.0,
         "severe_error_rate": 0.45,
-        "wrong_streak": 0,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "CHIEF_ANALYST_CALIBRATED": {
-        "samples": 10,
-        "accuracy": 0.5,
-        "avg_brier": 0.2666,
-        "wrong_rate": 0.5,
+        "samples": 11,
+        "accuracy": 0.4545,
+        "avg_brier": 0.2781,
+        "wrong_rate": 0.5455,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.5,
-        "wrong_streak": 0,
+        "severe_error_rate": 0.5455,
+        "wrong_streak": 1,
         "attribution": "概率校准偏差"
       },
       "flow": {
         "samples": 20,
         "accuracy": 0.65,
-        "avg_brier": 0.254,
+        "avg_brier": 0.2617,
         "wrong_rate": 0.35,
         "overconfidence_error_rate": 0.05,
         "severe_error_rate": 0.35,
-        "wrong_streak": 0,
+        "wrong_streak": 1,
         "attribution": "正常波动"
       },
       "macro": {
         "samples": 20,
         "accuracy": 0.4,
-        "avg_brier": 0.2643,
+        "avg_brier": 0.2659,
         "wrong_rate": 0.6,
         "overconfidence_error_rate": 0.0,
         "severe_error_rate": 0.6,
-        "wrong_streak": 3,
+        "wrong_streak": 0,
         "attribution": "方向判断错误偏多"
       },
       "overseas": {
         "samples": 20,
         "accuracy": 0.65,
-        "avg_brier": 0.2356,
+        "avg_brier": 0.2359,
         "wrong_rate": 0.35,
         "overconfidence_error_rate": 0.1,
         "severe_error_rate": 0.35,
-        "wrong_streak": 0,
+        "wrong_streak": 1,
         "attribution": "正常波动"
       },
       "sentiment": {
         "samples": 20,
-        "accuracy": 0.65,
-        "avg_brier": 0.2389,
-        "wrong_rate": 0.35,
+        "accuracy": 0.7,
+        "avg_brier": 0.2374,
+        "wrong_rate": 0.3,
         "overconfidence_error_rate": 0.0,
-        "severe_error_rate": 0.4,
+        "severe_error_rate": 0.35,
         "wrong_streak": 0,
         "attribution": "正常波动"
       },
       "technical": {
         "samples": 20,
         "accuracy": 0.45,
-        "avg_brier": 0.3888,
+        "avg_brier": 0.3802,
         "wrong_rate": 0.55,
         "overconfidence_error_rate": 0.5,
         "severe_error_rate": 0.55,
-        "wrong_streak": 1,
+        "wrong_streak": 2,
         "attribution": "过度自信偏多"
       }
     }
   },
   "event_memory_summary": {
-    "sample_count": 344,
+    "sample_count": 361,
     "events": {
       "geopolitical": {
-        "samples": 7,
-        "accuracy": 0.4286,
+        "samples": 8,
+        "accuracy": 0.5,
         "avg_brier": 0.25
       },
       "normal_noise": {
-        "samples": 66,
-        "accuracy": 0.7273,
-        "avg_brier": 0.2335
+        "samples": 74,
+        "accuracy": 0.6622,
+        "avg_brier": 0.2535
       },
       "overseas": {
         "samples": 1,
@@ -570,19 +570,19 @@
         "avg_brier": 0.2044
       },
       "policy_macro": {
-        "samples": 81,
-        "accuracy": 0.4198,
-        "avg_brier": 0.2581
+        "samples": 85,
+        "accuracy": 0.4118,
+        "avg_brier": 0.2597
       },
       "rmb_fx": {
-        "samples": 41,
-        "accuracy": 0.5366,
-        "avg_brier": 0.2575
+        "samples": 43,
+        "accuracy": 0.5116,
+        "avg_brier": 0.2603
       },
       "sentiment_flow": {
-        "samples": 41,
-        "accuracy": 0.4634,
-        "avg_brier": 0.2539
+        "samples": 43,
+        "accuracy": 0.4651,
+        "avg_brier": 0.2575
       },
       "trend_continuation": {
         "samples": 44,
@@ -597,48 +597,48 @@
     }
   },
   "similarity_memory_summary": {
-    "as_of": "2026-12-02",
-    "matched_samples": 344,
+    "as_of": "2026-12-03",
+    "matched_samples": 361,
     "nearest_cases": [
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "A9_SUPER_CHIEF",
-        "prob_up": 0.516,
-        "actual_up": 1,
-        "correct": 1
+        "prob_up": 0.5735,
+        "actual_up": 0,
+        "correct": 0
       },
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "A9_market_structure",
-        "prob_up": 0.4653,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
-        "agent": "technical",
-        "prob_up": 0.3865,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
-        "agent": "flow",
-        "prob_up": 0.6633,
-        "actual_up": 1,
+        "prob_up": 0.4331,
+        "actual_up": 0,
         "correct": 1
       },
       {
-        "date": "2026-12-01",
-        "similarity": 0.7779,
+        "date": "2026-12-02",
+        "similarity": 0.9135,
         "agent": "CHIEF_ANALYST_CALIBRATED",
-        "prob_up": 0.5452,
-        "actual_up": 1,
-        "correct": 1
+        "prob_up": 0.6273,
+        "actual_up": 0,
+        "correct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "similarity": 0.9135,
+        "agent": "technical",
+        "prob_up": 0.8213,
+        "actual_up": 0,
+        "correct": 0
+      },
+      {
+        "date": "2026-12-02",
+        "similarity": 0.9135,
+        "agent": "flow",
+        "prob_up": 0.6505,
+        "actual_up": 0,
+        "correct": 0
       }
     ]
   }
