@@ -16,7 +16,7 @@
     },
     "A9_geopolitical": {
       "neighbors": 11,
-      "weighted_accuracy": 0.4911,
+      "weighted_accuracy": 0.4912,
       "weighted_brier": 0.25,
       "avg_similarity": 0.6284
     },
@@ -34,7 +34,7 @@
     },
     "A9_market_structure": {
       "neighbors": 11,
-      "weighted_accuracy": 0.4911,
+      "weighted_accuracy": 0.4912,
       "weighted_brier": 0.2736,
       "avg_similarity": 0.6284
     },
@@ -46,7 +46,7 @@
     },
     "A9_policy": {
       "neighbors": 11,
-      "weighted_accuracy": 0.5089,
+      "weighted_accuracy": 0.5088,
       "weighted_brier": 0.2463,
       "avg_similarity": 0.6284
     },
@@ -108,7 +108,7 @@
   "nearest_cases": [
     {
       "date": "2026-12-02",
-      "similarity": 0.9135,
+      "similarity": 0.9136,
       "agent": "A9_SUPER_CHIEF",
       "prob_up": 0.5735,
       "actual_up": 0,
@@ -116,7 +116,7 @@
     },
     {
       "date": "2026-12-02",
-      "similarity": 0.9135,
+      "similarity": 0.9136,
       "agent": "A9_market_structure",
       "prob_up": 0.4331,
       "actual_up": 0,
@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-02",
-      "similarity": 0.9135,
+      "similarity": 0.9136,
       "agent": "CHIEF_ANALYST_CALIBRATED",
       "prob_up": 0.6273,
       "actual_up": 0,
@@ -132,7 +132,7 @@
     },
     {
       "date": "2026-12-02",
-      "similarity": 0.9135,
+      "similarity": 0.9136,
       "agent": "technical",
       "prob_up": 0.8213,
       "actual_up": 0,
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-12-02",
-      "similarity": 0.9135,
+      "similarity": 0.9136,
       "agent": "flow",
       "prob_up": 0.6505,
       "actual_up": 0,
