@@ -10,6 +10,7 @@ on:
       - "requirements.txt"
       - "site/community.js"
       - ".github/workflows/daily.yml"
+      - ".github/workflows/daily-watchdog.yml"
   # Singapore time (UTC+8): use several staggered post-close triggers.
   # GitHub schedule is best-effort and can be delayed or dropped under load.
   schedule:
