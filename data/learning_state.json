@@ -1,11 +1,11 @@
 {
   "regime": "震荡/趋势转换",
-  "event_label": "policy_macro",
+  "event_label": "overseas",
   "report": {
     "sample_count": 378,
     "as_of_date": "2026-12-04",
-    "event_label": "policy_macro",
-    "event_samples": 89,
+    "event_label": "overseas",
+    "event_samples": 1,
     "similarity_as_of": "2026-12-04",
     "similarity_matched_samples": 361,
     "nearest_cases": [
