@@ -109,14 +109,6 @@
     {
       "date": "2026-11-12",
       "similarity": 0.8639,
-      "agent": "flow",
-      "prob_up": 0.4865,
-      "actual_up": 0,
-      "correct": 1
-    },
-    {
-      "date": "2026-11-12",
-      "similarity": 0.8639,
       "agent": "macro",
       "prob_up": 0.5584,
       "actual_up": 0,
@@ -143,6 +135,14 @@
       "similarity": 0.8639,
       "agent": "overseas",
       "prob_up": 0.4912,
+      "actual_up": 0,
+      "correct": 1
+    },
+    {
+      "date": "2026-11-12",
+      "similarity": 0.8639,
+      "agent": "flow",
+      "prob_up": 0.4865,
       "actual_up": 0,
       "correct": 1
     }
