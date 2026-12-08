@@ -1,15 +1,15 @@
 {
-  "sample_count": 378,
+  "sample_count": 395,
   "events": {
     "geopolitical": {
-      "samples": 9,
-      "accuracy": 0.5556,
+      "samples": 10,
+      "accuracy": 0.6,
       "avg_brier": 0.25
     },
     "normal_noise": {
-      "samples": 82,
-      "accuracy": 0.6098,
-      "avg_brier": 0.2675
+      "samples": 90,
+      "accuracy": 0.5889,
+      "avg_brier": 0.2699
     },
     "overseas": {
       "samples": 1,
@@ -17,19 +17,19 @@
       "avg_brier": 0.2044
     },
     "policy_macro": {
-      "samples": 89,
-      "accuracy": 0.4045,
-      "avg_brier": 0.2607
+      "samples": 93,
+      "accuracy": 0.4301,
+      "avg_brier": 0.2602
     },
     "rmb_fx": {
-      "samples": 45,
-      "accuracy": 0.5333,
-      "avg_brier": 0.2587
+      "samples": 47,
+      "accuracy": 0.5532,
+      "avg_brier": 0.2524
     },
     "sentiment_flow": {
-      "samples": 45,
-      "accuracy": 0.4444,
-      "avg_brier": 0.2595
+      "samples": 47,
+      "accuracy": 0.4681,
+      "avg_brier": 0.2591
     },
     "trend_continuation": {
       "samples": 44,
@@ -45,9 +45,9 @@
   "by_brain": {
     "A9_SUPER_CHIEF": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.5714,
-        "avg_brier": 0.2602,
+        "samples": 8,
+        "accuracy": 0.625,
+        "avg_brier": 0.2585,
         "false_bull": 2,
         "false_bear": 1
       },
@@ -68,9 +68,9 @@
     },
     "A9_chief_super": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.5714,
-        "avg_brier": 0.2602,
+        "samples": 8,
+        "accuracy": 0.625,
+        "avg_brier": 0.2585,
         "false_bull": 2,
         "false_bear": 1
       },
@@ -91,8 +91,8 @@
     },
     "A9_geopolitical": {
       "geopolitical": {
-        "samples": 9,
-        "accuracy": 0.5556,
+        "samples": 10,
+        "accuracy": 0.6,
         "avg_brier": 0.25,
         "false_bull": 0,
         "false_bear": 4
@@ -107,9 +107,9 @@
     },
     "A9_global": {
       "rmb_fx": {
-        "samples": 9,
-        "accuracy": 0.6667,
-        "avg_brier": 0.2392,
+        "samples": 10,
+        "accuracy": 0.7,
+        "avg_brier": 0.2291,
         "false_bull": 1,
         "false_bear": 2
       },
@@ -123,8 +123,8 @@
     },
     "A9_macro": {
       "policy_macro": {
-        "samples": 9,
-        "accuracy": 0.3333,
+        "samples": 10,
+        "accuracy": 0.4,
         "avg_brier": 0.2507,
         "false_bull": 4,
         "false_bear": 2
@@ -139,9 +139,9 @@
     },
     "A9_market_structure": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.7143,
-        "avg_brier": 0.2167,
+        "samples": 8,
+        "accuracy": 0.75,
+        "avg_brier": 0.2121,
         "false_bull": 0,
         "false_bear": 2
       },
@@ -162,9 +162,9 @@
     },
     "A9_money_sentiment": {
       "sentiment_flow": {
-        "samples": 9,
-        "accuracy": 0.5556,
-        "avg_brier": 0.2778,
+        "samples": 10,
+        "accuracy": 0.6,
+        "avg_brier": 0.2751,
         "false_bull": 3,
         "false_bear": 1
       },
@@ -178,9 +178,9 @@
     },
     "A9_policy": {
       "policy_macro": {
-        "samples": 9,
-        "accuracy": 0.4444,
-        "avg_brier": 0.2513,
+        "samples": 10,
+        "accuracy": 0.5,
+        "avg_brier": 0.2512,
         "false_bull": 5,
         "false_bear": 0
       },
@@ -194,10 +194,10 @@
     },
     "A9_quant": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.5714,
-        "avg_brier": 0.2559,
-        "false_bull": 2,
+        "samples": 8,
+        "accuracy": 0.5,
+        "avg_brier": 0.2554,
+        "false_bull": 3,
         "false_bear": 1
       },
       "trend_continuation": {
@@ -217,10 +217,10 @@
     },
     "A9_technical": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.5714,
-        "avg_brier": 0.331,
-        "false_bull": 2,
+        "samples": 8,
+        "accuracy": 0.5,
+        "avg_brier": 0.3492,
+        "false_bull": 3,
         "false_bear": 1
       },
       "trend_continuation": {
@@ -247,9 +247,9 @@
         "false_bear": 0
       },
       "policy_macro": {
-        "samples": 35,
-        "accuracy": 0.5143,
-        "avg_brier": 0.2576,
+        "samples": 36,
+        "accuracy": 0.5278,
+        "avg_brier": 0.2572,
         "false_bull": 2,
         "false_bear": 15
       },
@@ -263,10 +263,10 @@
     },
     "CHIEF_ANALYST_CALIBRATED": {
       "normal_noise": {
-        "samples": 7,
-        "accuracy": 0.5714,
-        "avg_brier": 0.2582,
-        "false_bull": 2,
+        "samples": 8,
+        "accuracy": 0.5,
+        "avg_brier": 0.2573,
+        "false_bull": 3,
         "false_bear": 1
       },
       "trend_continuation": {
@@ -286,10 +286,10 @@
     },
     "flow": {
       "normal_noise": {
-        "samples": 20,
-        "accuracy": 0.7,
-        "avg_brier": 0.2424,
-        "false_bull": 3,
+        "samples": 21,
+        "accuracy": 0.6667,
+        "avg_brier": 0.2468,
+        "false_bull": 4,
         "false_bear": 3
       },
       "trend_continuation": {
@@ -309,9 +309,9 @@
     },
     "macro": {
       "policy_macro": {
-        "samples": 36,
-        "accuracy": 0.3056,
-        "avg_brier": 0.2686,
+        "samples": 37,
+        "accuracy": 0.3243,
+        "avg_brier": 0.2681,
         "false_bull": 18,
         "false_bear": 7
       },
@@ -325,9 +325,9 @@
     },
     "overseas": {
       "rmb_fx": {
-        "samples": 36,
-        "accuracy": 0.5,
-        "avg_brier": 0.2635,
+        "samples": 37,
+        "accuracy": 0.5135,
+        "avg_brier": 0.2587,
         "false_bull": 10,
         "false_bear": 8
       },
@@ -341,9 +341,9 @@
     },
     "sentiment": {
       "sentiment_flow": {
-        "samples": 36,
-        "accuracy": 0.4167,
-        "avg_brier": 0.255,
+        "samples": 37,
+        "accuracy": 0.4324,
+        "avg_brier": 0.2548,
         "false_bull": 13,
         "false_bear": 8
       },
@@ -357,10 +357,10 @@
     },
     "technical": {
       "normal_noise": {
-        "samples": 20,
-        "accuracy": 0.55,
-        "avg_brier": 0.3005,
-        "false_bull": 2,
+        "samples": 21,
+        "accuracy": 0.5238,
+        "avg_brier": 0.3039,
+        "false_bull": 3,
         "false_bear": 7
       },
       "trend_continuation": {
