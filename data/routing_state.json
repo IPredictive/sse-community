@@ -7,8 +7,8 @@
     "market_structure": 1.08,
     "macro": 1.12,
     "policy": 1.12,
-    "geopolitical": 1.06,
-    "global": 1.04,
+    "geopolitical": 1.0,
+    "global": 1.0,
     "money_sentiment": 1.05
   },
   "dominant_brains": [
@@ -18,14 +18,13 @@
   ],
   "reasons": [
     "震荡/未知状态：提高结构与资金情绪脑权重",
-    "事件路由：policy_macro → policy",
-    "压力测试偏高：加强风险/全球脑"
+    "事件路由：policy_macro → policy"
   ],
   "bounds": [
     0.82,
     1.22
   ],
-  "downside_stress_avg": 0.3782,
-  "scenario_penalty": 0.067,
-  "base_date": "2026-12-08"
+  "downside_stress_avg": 0.438,
+  "scenario_penalty": 0.0341,
+  "base_date": "2026-12-09"
 }
