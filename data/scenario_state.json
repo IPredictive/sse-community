@@ -1,81 +1,81 @@
 {
-  "base_prob_up": 0.5449,
-  "stress_adjusted_prob_up": 0.5192,
-  "scenario_penalty": 0.0257,
-  "downside_stress_avg": 0.4533,
+  "base_prob_up": 0.5479,
+  "stress_adjusted_prob_up": 0.5237,
+  "scenario_penalty": 0.0241,
+  "downside_stress_avg": 0.4561,
   "regime": "震荡/趋势转换",
   "features": {
-    "t20": -0.004177,
-    "t60": -0.078691,
+    "t20": -0.004144,
+    "t60": -0.078661,
     "vol": 0.012159,
     "sp": 0.000136,
     "nas": 0.001551,
     "hsi": 0.008989,
-    "rmb": -0.00042,
-    "news": -0.13135,
+    "rmb": -0.00039,
+    "news": -0.140698,
     "macro": 0.0
   },
   "scenarios": [
     {
       "name": "base",
       "label": "基准",
-      "prob_up": 0.5449,
+      "prob_up": 0.5479,
       "confidence": 0.5635,
       "delta": 0.0
     },
     {
       "name": "bull",
       "label": "上行扩张",
-      "prob_up": 0.6049,
+      "prob_up": 0.6079,
       "confidence": 0.7735,
       "delta": 0.06
     },
     {
       "name": "bear",
       "label": "下行压力",
-      "prob_up": 0.4841,
+      "prob_up": 0.487,
       "confidence": 0.7764,
       "delta": -0.0608
     },
     {
       "name": "shock",
       "label": "综合冲击",
-      "prob_up": 0.4224,
+      "prob_up": 0.4253,
       "confidence": 0.85,
       "delta": -0.1226
     },
     {
       "name": "liquidity",
       "label": "流动性冲击",
-      "prob_up": 0.4449,
+      "prob_up": 0.4479,
       "confidence": 0.85,
       "delta": -0.1
     },
     {
       "name": "geopolitical",
       "label": "地缘风险",
-      "prob_up": 0.4484,
+      "prob_up": 0.4508,
       "confidence": 0.85,
-      "delta": -0.0966
+      "delta": -0.097
     },
     {
       "name": "policy_stimulus",
       "label": "政策刺激",
-      "prob_up": 0.6249,
+      "prob_up": 0.6279,
       "confidence": 0.8435,
       "delta": 0.08
     },
     {
       "name": "rmb_shock",
       "label": "人民币冲击",
-      "prob_up": 0.4749,
+      "prob_up": 0.4779,
       "confidence": 0.8085,
       "delta": -0.07
     },
     {
       "name": "overseas_selloff",
       "label": "海外急跌",
-      "prob_up": 0.4449,
+      "prob_up": 0.4479,
       "confidence": 0.85,
       "delta": -0.1
     }
@@ -86,5 +86,5 @@
     null
   ],
   "base_date": "2026-12-10",
-  "updated_at": "2026-12-10T01:33:55.386696Z"
+  "updated_at": "2026-12-10T01:37:12.529213Z"
 }

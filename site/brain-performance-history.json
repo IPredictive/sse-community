@@ -8046,7 +8046,7 @@
       "date": "2026-12-10",
       "family": "A9",
       "brain_count": 8,
-      "probability_spread": 0.350388,
+      "probability_spread": 0.350305,
       "direction_disagreement": 4,
       "triggered": true,
       "threshold": 0.35
