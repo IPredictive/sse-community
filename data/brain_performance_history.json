@@ -8353,8 +8353,8 @@
       "date": "2026-12-11",
       "family": "A9",
       "brain_count": 8,
-      "probability_spread": 0.424436,
-      "direction_disagreement": 3,
+      "probability_spread": 0.401506,
+      "direction_disagreement": 4,
       "triggered": true,
       "threshold": 0.35
     }
