@@ -109,6 +109,22 @@
     {
       "date": "2026-11-13",
       "similarity": 0.9018,
+      "agent": "CHIEF_ANALYST",
+      "prob_up": 0.4081,
+      "actual_up": 0,
+      "correct": 1
+    },
+    {
+      "date": "2026-11-13",
+      "similarity": 0.9018,
+      "agent": "sentiment",
+      "prob_up": 0.4819,
+      "actual_up": 0,
+      "correct": 1
+    },
+    {
+      "date": "2026-11-13",
+      "similarity": 0.9018,
       "agent": "technical",
       "prob_up": 0.1516,
       "actual_up": 0,
@@ -125,26 +141,10 @@
     {
       "date": "2026-11-13",
       "similarity": 0.9018,
-      "agent": "sentiment",
-      "prob_up": 0.4819,
-      "actual_up": 0,
-      "correct": 1
-    },
-    {
-      "date": "2026-11-13",
-      "similarity": 0.9018,
       "agent": "macro",
       "prob_up": 0.562,
       "actual_up": 0,
       "correct": 0
-    },
-    {
-      "date": "2026-11-13",
-      "similarity": 0.9018,
-      "agent": "flow",
-      "prob_up": 0.4816,
-      "actual_up": 0,
-      "correct": 1
     }
   ]
 }
