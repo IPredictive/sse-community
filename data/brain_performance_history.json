@@ -8660,8 +8660,8 @@
       "date": "2026-12-15",
       "family": "A9",
       "brain_count": 8,
-      "probability_spread": 0.291931,
-      "direction_disagreement": 4,
+      "probability_spread": 0.291635,
+      "direction_disagreement": 3,
       "triggered": false,
       "threshold": 0.35
     }

@@ -24,7 +24,7 @@
     0.82,
     1.22
   ],
-  "downside_stress_avg": 0.453,
-  "scenario_penalty": 0.0259,
+  "downside_stress_avg": 0.4615,
+  "scenario_penalty": 0.0211,
   "base_date": "2026-12-15"
 }
