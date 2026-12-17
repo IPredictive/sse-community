@@ -117,32 +117,32 @@
     {
       "date": "2026-12-16",
       "similarity": 0.949,
-      "agent": "technical",
-      "prob_up": 0.7241,
+      "agent": "CHIEF_ANALYST",
+      "prob_up": 0.4881,
+      "actual_up": 0,
+      "correct": 1
+    },
+    {
+      "date": "2026-12-16",
+      "similarity": 0.949,
+      "agent": "A9_money_sentiment",
+      "prob_up": 0.545,
       "actual_up": 0,
       "correct": 0
     },
     {
       "date": "2026-12-16",
       "similarity": 0.949,
-      "agent": "flow",
-      "prob_up": 0.3746,
+      "agent": "A9_chief_super",
+      "prob_up": 0.5095,
       "actual_up": 0,
-      "correct": 1
+      "correct": 0
     },
     {
       "date": "2026-12-16",
       "similarity": 0.949,
-      "agent": "CHIEF_ANALYST_CALIBRATED",
-      "prob_up": 0.4768,
-      "actual_up": 0,
-      "correct": 1
-    },
-    {
-      "date": "2026-12-16",
-      "similarity": 0.949,
-      "agent": "A9_market_structure",
-      "prob_up": 0.4788,
+      "agent": "A9_geopolitical",
+      "prob_up": 0.5,
       "actual_up": 0,
       "correct": 1
     }
