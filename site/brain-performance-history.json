@@ -9275,7 +9275,7 @@
       "family": "A9",
       "brain_count": 8,
       "probability_spread": 0.221036,
-      "direction_disagreement": 3,
+      "direction_disagreement": 4,
       "triggered": false,
       "threshold": 0.35
     }
