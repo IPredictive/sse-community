@@ -1,83 +1,83 @@
 {
-  "base_prob_up": 0.5909,
-  "stress_adjusted_prob_up": 0.5907,
-  "scenario_penalty": 0.0002,
-  "downside_stress_avg": 0.4996,
+  "base_prob_up": 0.5971,
+  "stress_adjusted_prob_up": 0.5971,
+  "scenario_penalty": 0.0,
+  "downside_stress_avg": 0.5067,
   "regime": "震荡/趋势转换",
   "features": {
-    "t20": 0.010739,
-    "t60": -0.070809,
-    "vol": 0.011983,
-    "sp": 0.022855,
-    "nas": 0.030267,
-    "hsi": -0.003832,
-    "rmb": -0.000582,
-    "news": -0.101595,
-    "macro": 0.8544
+    "t20": 0.024322,
+    "t60": -0.066018,
+    "vol": 0.011595,
+    "sp": 0.031907,
+    "nas": 0.041439,
+    "hsi": 0.006125,
+    "rmb": -0.002578,
+    "news": 0.0,
+    "macro": 0.7158
   },
   "scenarios": [
     {
       "name": "base",
       "label": "基准",
-      "prob_up": 0.5909,
-      "confidence": 0.5641,
+      "prob_up": 0.5971,
+      "confidence": 0.5652,
       "delta": 0.0
     },
     {
       "name": "bull",
       "label": "上行扩张",
-      "prob_up": 0.7556,
+      "prob_up": 0.7478,
       "confidence": 0.85,
-      "delta": 0.1647
+      "delta": 0.1508
     },
     {
       "name": "bear",
       "label": "下行压力",
-      "prob_up": 0.5309,
-      "confidence": 0.7741,
+      "prob_up": 0.5371,
+      "confidence": 0.7752,
       "delta": -0.06
     },
     {
       "name": "shock",
       "label": "综合冲击",
-      "prob_up": 0.4685,
+      "prob_up": 0.4747,
       "confidence": 0.85,
-      "delta": -0.1224
+      "delta": -0.1223
     },
     {
       "name": "liquidity",
       "label": "流动性冲击",
-      "prob_up": 0.4909,
+      "prob_up": 0.4971,
       "confidence": 0.85,
       "delta": -0.1
     },
     {
       "name": "geopolitical",
       "label": "地缘风险",
-      "prob_up": 0.4958,
+      "prob_up": 0.5071,
       "confidence": 0.85,
-      "delta": -0.0951
+      "delta": -0.09
     },
     {
       "name": "policy_stimulus",
       "label": "政策刺激",
-      "prob_up": 0.7136,
+      "prob_up": 0.7129,
       "confidence": 0.85,
-      "delta": 0.1227
+      "delta": 0.1158
     },
     {
       "name": "rmb_shock",
       "label": "人民币冲击",
-      "prob_up": 0.5209,
-      "confidence": 0.8091,
+      "prob_up": 0.5271,
+      "confidence": 0.8102,
       "delta": -0.07
     },
     {
       "name": "overseas_selloff",
       "label": "海外急跌",
-      "prob_up": 0.4908,
+      "prob_up": 0.4971,
       "confidence": 0.85,
-      "delta": -0.1002
+      "delta": -0.1
     }
   ],
   "risk_flags": [
@@ -85,6 +85,6 @@
     null,
     null
   ],
-  "base_date": "2026-12-17",
-  "updated_at": "2026-12-17T15:52:54.012997Z"
+  "base_date": "2026-12-18",
+  "updated_at": "2026-12-18T14:17:16.490185Z"
 }
