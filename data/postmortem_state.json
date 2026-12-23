@@ -1,10 +1,10 @@
 {
-  "sample_count": 531,
+  "sample_count": 548,
   "agents": {
     "A9_SUPER_CHIEF": {
       "samples": 20,
       "accuracy": 0.5,
-      "avg_brier": 0.2509,
+      "avg_brier": 0.2495,
       "wrong_rate": 0.5,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.5,
@@ -14,7 +14,7 @@
     "A9_chief_super": {
       "samples": 20,
       "accuracy": 0.5,
-      "avg_brier": 0.2509,
+      "avg_brier": 0.2495,
       "wrong_rate": 0.5,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.5,
@@ -28,13 +28,13 @@
       "wrong_rate": 0.45,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 1.0,
-      "wrong_streak": 2,
+      "wrong_streak": 0,
       "attribution": "概率校准偏差"
     },
     "A9_global": {
       "samples": 20,
       "accuracy": 0.75,
-      "avg_brier": 0.217,
+      "avg_brier": 0.2171,
       "wrong_rate": 0.25,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.25,
@@ -44,21 +44,21 @@
     "A9_macro": {
       "samples": 20,
       "accuracy": 0.45,
-      "avg_brier": 0.2535,
+      "avg_brier": 0.2494,
       "wrong_rate": 0.55,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.75,
-      "wrong_streak": 0,
+      "wrong_streak": 1,
       "attribution": "概率校准偏差"
     },
     "A9_market_structure": {
       "samples": 20,
       "accuracy": 0.55,
-      "avg_brier": 0.2531,
+      "avg_brier": 0.2572,
       "wrong_rate": 0.45,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.45,
-      "wrong_streak": 2,
+      "wrong_streak": 0,
       "attribution": "概率校准偏差"
     },
     "A9_money_sentiment": {
@@ -78,13 +78,13 @@
       "wrong_rate": 0.55,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.6,
-      "wrong_streak": 0,
+      "wrong_streak": 1,
       "attribution": "概率校准偏差"
     },
     "A9_quant": {
       "samples": 20,
       "accuracy": 0.45,
-      "avg_brier": 0.271,
+      "avg_brier": 0.2761,
       "wrong_rate": 0.55,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.55,
@@ -93,18 +93,18 @@
     },
     "A9_technical": {
       "samples": 20,
-      "accuracy": 0.45,
-      "avg_brier": 0.3058,
-      "wrong_rate": 0.55,
+      "accuracy": 0.4,
+      "avg_brier": 0.3099,
+      "wrong_rate": 0.6,
       "overconfidence_error_rate": 0.35,
       "severe_error_rate": 0.7,
-      "wrong_streak": 0,
-      "attribution": "过度自信偏多"
+      "wrong_streak": 1,
+      "attribution": "方向判断错误偏多"
     },
     "CHIEF_ANALYST": {
       "samples": 20,
       "accuracy": 0.6,
-      "avg_brier": 0.2534,
+      "avg_brier": 0.2538,
       "wrong_rate": 0.4,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.4,
@@ -114,7 +114,7 @@
     "CHIEF_ANALYST_CALIBRATED": {
       "samples": 20,
       "accuracy": 0.55,
-      "avg_brier": 0.2582,
+      "avg_brier": 0.2578,
       "wrong_rate": 0.45,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.45,
@@ -124,27 +124,27 @@
     "flow": {
       "samples": 20,
       "accuracy": 0.5,
-      "avg_brier": 0.2682,
+      "avg_brier": 0.2697,
       "wrong_rate": 0.5,
       "overconfidence_error_rate": 0.1,
       "severe_error_rate": 0.5,
-      "wrong_streak": 2,
+      "wrong_streak": 0,
       "attribution": "概率校准偏差"
     },
     "macro": {
       "samples": 20,
-      "accuracy": 0.35,
-      "avg_brier": 0.2665,
-      "wrong_rate": 0.65,
+      "accuracy": 0.4,
+      "avg_brier": 0.2624,
+      "wrong_rate": 0.6,
       "overconfidence_error_rate": 0.05,
-      "severe_error_rate": 0.7,
+      "severe_error_rate": 0.65,
       "wrong_streak": 0,
       "attribution": "方向判断错误偏多"
     },
     "overseas": {
       "samples": 20,
       "accuracy": 0.75,
-      "avg_brier": 0.2158,
+      "avg_brier": 0.2169,
       "wrong_rate": 0.25,
       "overconfidence_error_rate": 0.1,
       "severe_error_rate": 0.25,
@@ -154,17 +154,17 @@
     "sentiment": {
       "samples": 20,
       "accuracy": 0.5,
-      "avg_brier": 0.2501,
+      "avg_brier": 0.2492,
       "wrong_rate": 0.5,
       "overconfidence_error_rate": 0.0,
       "severe_error_rate": 0.55,
-      "wrong_streak": 0,
+      "wrong_streak": 1,
       "attribution": "概率校准偏差"
     },
     "technical": {
       "samples": 20,
       "accuracy": 0.4,
-      "avg_brier": 0.4012,
+      "avg_brier": 0.4117,
       "wrong_rate": 0.6,
       "overconfidence_error_rate": 0.4,
       "severe_error_rate": 0.6,
