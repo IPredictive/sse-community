@@ -12,32 +12,16 @@
       {
         "date": "2026-12-18",
         "similarity": 0.9346,
-        "agent": "flow",
-        "prob_up": 0.4554,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-18",
-        "similarity": 0.9346,
-        "agent": "macro",
-        "prob_up": 0.6872,
+        "agent": "A9_technical",
+        "prob_up": 0.69,
         "actual_up": 1,
         "correct": 1
       },
       {
         "date": "2026-12-18",
         "similarity": 0.9346,
-        "agent": "A9_market_structure",
-        "prob_up": 0.497,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-18",
-        "similarity": 0.9346,
-        "agent": "A9_policy",
-        "prob_up": 0.5026,
+        "agent": "A9_quant",
+        "prob_up": 0.5198,
         "actual_up": 1,
         "correct": 1
       },
@@ -48,6 +32,22 @@
         "prob_up": 0.6632,
         "actual_up": 1,
         "correct": 1
+      },
+      {
+        "date": "2026-12-18",
+        "similarity": 0.9346,
+        "agent": "sentiment",
+        "prob_up": 0.5036,
+        "actual_up": 1,
+        "correct": 1
+      },
+      {
+        "date": "2026-12-18",
+        "similarity": 0.9346,
+        "agent": "flow",
+        "prob_up": 0.4554,
+        "actual_up": 1,
+        "correct": 0
       }
     ],
     "brains": {
@@ -603,32 +603,16 @@
       {
         "date": "2026-12-18",
         "similarity": 0.9346,
-        "agent": "flow",
-        "prob_up": 0.4554,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-18",
-        "similarity": 0.9346,
-        "agent": "macro",
-        "prob_up": 0.6872,
+        "agent": "A9_technical",
+        "prob_up": 0.69,
         "actual_up": 1,
         "correct": 1
       },
       {
         "date": "2026-12-18",
         "similarity": 0.9346,
-        "agent": "A9_market_structure",
-        "prob_up": 0.497,
-        "actual_up": 1,
-        "correct": 0
-      },
-      {
-        "date": "2026-12-18",
-        "similarity": 0.9346,
-        "agent": "A9_policy",
-        "prob_up": 0.5026,
+        "agent": "A9_quant",
+        "prob_up": 0.5198,
         "actual_up": 1,
         "correct": 1
       },
@@ -639,6 +623,22 @@
         "prob_up": 0.6632,
         "actual_up": 1,
         "correct": 1
+      },
+      {
+        "date": "2026-12-18",
+        "similarity": 0.9346,
+        "agent": "sentiment",
+        "prob_up": 0.5036,
+        "actual_up": 1,
+        "correct": 1
+      },
+      {
+        "date": "2026-12-18",
+        "similarity": 0.9346,
+        "agent": "flow",
+        "prob_up": 0.4554,
+        "actual_up": 1,
+        "correct": 0
       }
     ]
   }

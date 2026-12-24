@@ -10502,8 +10502,8 @@
       "date": "2026-12-24",
       "family": "A9",
       "brain_count": 8,
-      "probability_spread": 0.059645,
-      "direction_disagreement": 3,
+      "probability_spread": 0.185628,
+      "direction_disagreement": 4,
       "triggered": false,
       "threshold": 0.35
     }
