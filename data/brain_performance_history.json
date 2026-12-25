@@ -10809,7 +10809,7 @@
       "date": "2026-12-25",
       "family": "A9",
       "brain_count": 8,
-      "probability_spread": 0.199678,
+      "probability_spread": 0.199677,
       "direction_disagreement": 4,
       "triggered": false,
       "threshold": 0.35
