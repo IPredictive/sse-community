@@ -109,40 +109,40 @@
     {
       "date": "2026-12-30",
       "similarity": 0.9422,
-      "agent": "flow",
-      "prob_up": 0.4889,
+      "agent": "A9_global",
+      "prob_up": 0.5241,
+      "actual_up": 1,
+      "correct": 1
+    },
+    {
+      "date": "2026-12-30",
+      "similarity": 0.9422,
+      "agent": "A9_geopolitical",
+      "prob_up": 0.5,
       "actual_up": 1,
       "correct": 0
     },
     {
       "date": "2026-12-30",
       "similarity": 0.9422,
-      "agent": "technical",
-      "prob_up": 0.0865,
+      "agent": "overseas",
+      "prob_up": 0.6518,
       "actual_up": 1,
-      "correct": 0
-    },
-    {
-      "date": "2026-12-30",
-      "similarity": 0.9422,
-      "agent": "CHIEF_ANALYST_CALIBRATED",
-      "prob_up": 0.456,
-      "actual_up": 1,
-      "correct": 0
-    },
-    {
-      "date": "2026-12-30",
-      "similarity": 0.9422,
-      "agent": "A9_policy",
-      "prob_up": 0.4896,
-      "actual_up": 1,
-      "correct": 0
+      "correct": 1
     },
     {
       "date": "2026-12-30",
       "similarity": 0.9422,
       "agent": "A9_macro",
       "prob_up": 0.4856,
+      "actual_up": 1,
+      "correct": 0
+    },
+    {
+      "date": "2026-12-30",
+      "similarity": 0.9422,
+      "agent": "A9_quant",
+      "prob_up": 0.4772,
       "actual_up": 1,
       "correct": 0
     }

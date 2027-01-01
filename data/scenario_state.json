@@ -1,83 +1,83 @@
 {
-  "base_prob_up": 0.5272,
-  "stress_adjusted_prob_up": 0.4921,
-  "scenario_penalty": 0.0351,
-  "downside_stress_avg": 0.4362,
+  "base_prob_up": 0.5199,
+  "stress_adjusted_prob_up": 0.4808,
+  "scenario_penalty": 0.0391,
+  "downside_stress_avg": 0.4289,
   "regime": "震荡/趋势转换",
   "features": {
     "t20": -0.014478,
     "t60": -0.052712,
     "vol": 0.005611,
-    "sp": -0.009147,
-    "nas": -0.01142,
+    "sp": -0.008979,
+    "nas": -0.009569,
     "hsi": 0.002186,
-    "rmb": -0.007696,
+    "rmb": 0.0,
     "news": 0.0,
-    "macro": -0.07814
+    "macro": 0.0
   },
   "scenarios": [
     {
       "name": "base",
       "label": "基准",
-      "prob_up": 0.5272,
+      "prob_up": 0.5199,
       "confidence": 0.5832,
       "delta": 0.0
     },
     {
       "name": "bull",
       "label": "上行扩张",
-      "prob_up": 0.5872,
+      "prob_up": 0.5799,
       "confidence": 0.7932,
       "delta": 0.06
     },
     {
       "name": "bear",
       "label": "下行压力",
-      "prob_up": 0.4643,
+      "prob_up": 0.457,
       "confidence": 0.8033,
       "delta": -0.0629
     },
     {
       "name": "shock",
       "label": "综合冲击",
-      "prob_up": 0.4056,
+      "prob_up": 0.3984,
       "confidence": 0.85,
       "delta": -0.1216
     },
     {
       "name": "liquidity",
       "label": "流动性冲击",
-      "prob_up": 0.4272,
+      "prob_up": 0.4199,
       "confidence": 0.85,
       "delta": -0.1
     },
     {
       "name": "geopolitical",
       "label": "地缘风险",
-      "prob_up": 0.4372,
+      "prob_up": 0.4299,
       "confidence": 0.85,
       "delta": -0.09
     },
     {
       "name": "policy_stimulus",
       "label": "政策刺激",
-      "prob_up": 0.6072,
+      "prob_up": 0.5999,
       "confidence": 0.85,
       "delta": 0.08
     },
     {
       "name": "rmb_shock",
       "label": "人民币冲击",
-      "prob_up": 0.4572,
+      "prob_up": 0.4499,
       "confidence": 0.8282,
       "delta": -0.07
     },
     {
       "name": "overseas_selloff",
       "label": "海外急跌",
-      "prob_up": 0.4256,
+      "prob_up": 0.4184,
       "confidence": 0.85,
-      "delta": -0.1016
+      "delta": -0.1015
     }
   ],
   "risk_flags": [
@@ -86,5 +86,5 @@
     null
   ],
   "base_date": "2026-12-31",
-  "updated_at": "2026-12-31T15:40:08.655342Z"
+  "updated_at": "2027-01-01T16:56:11.813973Z"
 }
