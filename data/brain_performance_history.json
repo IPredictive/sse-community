@@ -11731,7 +11731,7 @@
       "family": "A9",
       "brain_count": 8,
       "probability_spread": 0.278535,
-      "direction_disagreement": 2,
+      "direction_disagreement": 4,
       "triggered": false,
       "threshold": 0.35
     }
